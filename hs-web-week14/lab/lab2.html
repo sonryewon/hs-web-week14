@@ -4,21 +4,76 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>14주차 실습 2</title>
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.7;
+      padding: 24px;
+      background: #f6f3fa;
+      color: #222;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px;
+      background: #ffffff;
+      border-left: 5px solid #5B2C82;
+      border-radius: 10px;
+    }
+    h1 {
+      margin-top: 0;
+      color: #5B2C82;
+      font-size: 1.4rem;
+    }
+    .preview {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px;
+      margin: 16px 0;
+      background: #f9f7fc;
+      border: 1px dashed #4FAEE3;
+      border-radius: 8px;
+    }
+    .preview a {
+      padding: 8px 16px;
+      background: #5B2C82;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    .preview a:hover {
+      background: #4FAEE3;
+    }
+    code {
+      background: #f0ebf7;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #5B2C82;
+    }
+  </style>
 </head>
 <body>
   <!--
   실습 2 · 응용
-
-  문제: 배포 후 CSS와 이미지가 안 뜨는 아래 코드를 고치세요. 문제는 경로가 루트(/)로 시작하는 것과 파일명 대소문자입니다. 실제 파일명은 style.css와 logo.png입니다.
-  힌트: GitHub Pages의 리포 하위 주소에서는 /로 시작하는 경로가 사이트 루트를 가리켜 파일을 못 찾습니다.
-  꼭 들어가야 하는 것: href="style.css"|href="./style.css"  logo.png  about.html
+  수정 내용:
+  1. /Style.css -> ./style.css (루트 경로 제거 + 소문자 일치)
+  2. /images/Logo.PNG -> ./images/logo.png (루트 경로 제거 + 소문자 일치)
+  3. /about.html -> ./about.html (상대 경로로 변경)
   -->
-  <head>
-    <link rel="stylesheet" href="/Style.css">
-  </head>
-  <body>
-    <img src="/images/Logo.PNG" alt="로고">
-    <a href="/about.html">소개</a>
-  </body>
+  <main class="container">
+    <h1>14주차 실습 2 — 배포 경로 및 대소문자 수정</h1>
+    <div class="preview">
+      <img src="./images/logo.png" alt="로고">
+      <a href="./about.html">소개</a>
+    </div>
+    <ul>
+      <li>CSS: <code>/Style.css</code> → <code>./style.css</code></li>
+      <li>이미지: <code>/images/Logo.PNG</code> → <code>./images/logo.png</code></li>
+      <li>링크: <code>/about.html</code> → <code>./about.html</code></li>
+    </ul>
+  </main>
 </body>
 </html>
